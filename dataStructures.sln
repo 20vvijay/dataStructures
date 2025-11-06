@@ -1,0 +1,22 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "dataStructures", "dataStructures.csproj", "{B9A754FE-C398-42D2-AFD2-8F0AE20D28F7}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "queues", "queues\queues.csproj", "{6E9190BB-29B4-40F0-A786-3A8B0EF323F6}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{B9A754FE-C398-42D2-AFD2-8F0AE20D28F7}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{B9A754FE-C398-42D2-AFD2-8F0AE20D28F7}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{B9A754FE-C398-42D2-AFD2-8F0AE20D28F7}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{B9A754FE-C398-42D2-AFD2-8F0AE20D28F7}.Release|Any CPU.Build.0 = Release|Any CPU
+		{6E9190BB-29B4-40F0-A786-3A8B0EF323F6}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{6E9190BB-29B4-40F0-A786-3A8B0EF323F6}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{6E9190BB-29B4-40F0-A786-3A8B0EF323F6}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{6E9190BB-29B4-40F0-A786-3A8B0EF323F6}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+EndGlobal
